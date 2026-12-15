@@ -2,7 +2,7 @@
 
 ![middle-drag over any node](pics/hero.png)
 
-you know when you middle-mouse drag to pan around a workflow and it just... doesn't, cause your cursor is over some node's panel? and if the node's big, that's all you can see, so you gotta zoom way out and find a bit of empty canvas to drag on. yeah. this fixes that.
+you know when you middle-mouse drag to pan around a workflow and it just... doesn't, because your cursor is over some node's panel? and if the node's big, that's all you can see, so you gotta zoom way out and find a bit of empty canvas to drag on. yeah. this fixes that.
 
 drop one **Nimble Middle Pan** anywhere on the workflow. that's it. middle-drag pans over every node now: text boxes, previews, custom panels, whatever.
 
